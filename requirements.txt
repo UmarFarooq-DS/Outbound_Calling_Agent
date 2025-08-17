@@ -1,0 +1,28 @@
+# Core dependencies
+twilio
+flask
+requests
+python-dotenv
+
+# MongoDB integration
+pymongo
+dnspython
+
+# Performance and optimization
+gunicorn
+gevent
+
+# Utilities
+python-dateutil
+pytz
+
+# Development and debugging (optional)
+pytest
+black
+flake8
+
+# Security
+cryptography
+
+# Logging
+colorlog
